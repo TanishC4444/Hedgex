@@ -39,3 +39,7 @@ If installation fails, confirm the virtual environment is active and use the req
 - [Portfolio analysis](PORTFOLIO_ANALYSIS.md).
 - [Earlier variants and preserved history](docs/consolidation/README.md). This is the maintained repo; `finalSMGHedgex` and `PCIS_FantasySMG` are archived.
 - [MIT license](LICENSE).
+
+---
+
+[Related projects and research — Tanish Chauhan](https://github.com/TanishC4444/TanishC4444/blob/main/WORK.md)
